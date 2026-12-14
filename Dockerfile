@@ -1,4 +1,8 @@
-FROM alpine:3.24.2
+# check=skip=InvalidDefaultArgInFrom
+
+# Supply the required build argument from alpine-version.txt.
+ARG ALPINE_VERSION
+FROM alpine:${ALPINE_VERSION}
 
 # Copy all needed files
 COPY entrypoint.sh /
