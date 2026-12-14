@@ -376,6 +376,10 @@ If you have any questions or need help, please:
 - 🌟 Star this repository if you find it useful!
 
 ## 🧪 End-to-End Validation
+
+The image build, APK dependency updater, and exact Alpine runtime test use `alpine-version.txt`.
+For a direct Docker build, pass `--build-arg "ALPINE_VERSION=$(cat alpine-version.txt)"`.
+
 Use the manual workflow `.github/workflows/manual-e2e-validate.yml` to validate this action against the centralized E2E repository.
 
 - `mode=ref` validates ref-oriented E2E paths against stable pinned action refs.
